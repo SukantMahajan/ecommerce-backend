@@ -1,0 +1,17 @@
+.env
+node_modules/
+dist/
+logs/
+coverage/
+*.log
+.DS_Store
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.idea/
+.vscode/
+*.sublime-project
+*.sublime-workspace
+*.iml
+# Ignore build output
+build/
